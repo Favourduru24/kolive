@@ -53,7 +53,7 @@ export default function Hero() {
         {/* Eyebrow */}
         <div className="hero-fade-up eyebrow mb-5 text-brand-primary" style={delay(0)}>
           <span className="hero-ping h-1.5 w-1.5 rounded-full bg-brand-primary" />
-          Welcome to Ave Maria
+          Welcome to Gemstone
         </div>
 
         {/* Main Heading */}

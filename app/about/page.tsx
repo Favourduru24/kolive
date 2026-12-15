@@ -10,15 +10,15 @@ import VisitCTA from "../components/shared/VisitCTA";
 
 
 export const metadata: Metadata = {
-  title: "About Us | Ave Maria",
-  description: "Meet Ave Maria: our story, mission, values and the caring educators behind every joyful day.",
+  title: "About Us | Gemstone",
+  description: "Meet Gemstone: our story, mission, values and the caring educators behind every joyful day.",
 };
 
 export default function AboutPage() {
   return (
     <main>
       <PageHero
-        eyebrow="About Ave Maria"
+        eyebrow="About Gemstone"
         title="Growing curious, confident and kind little humans."
         description="We're a community of educators and families who believe the early years should be full of play, care and discovery. Here's who we are and what we stand for."
       >

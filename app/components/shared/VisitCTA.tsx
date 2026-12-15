@@ -123,7 +123,7 @@ export default function VisitCTA() {
             <span className="cta-calendar">
               <CalendarDays size={13} />
             </span>
-            Come Experience Ave Maria Academy
+            Come Experience Gemstone Academy
           </span>
 
           <h2
@@ -151,7 +151,7 @@ export default function VisitCTA() {
           <div className="cta-left mt-8" style={delay(afterWords + 250)}>
             <a
               ref={buttonRef}
-              href="mailto:hello@avemaria.com?subject=Schedule%20a%20Visit"
+              href="mailto:hello@gemstone.com?subject=Schedule%20a%20Visit"
               onPointerMove={handleMagnetMove}
               onPointerLeave={handleMagnetLeave}
               className="cta-magnetic hero-shine group inline-flex items-center gap-3 rounded-full bg-brand-primary px-7 py-4 text-xs font-extrabold text-white hover:-translate-y-1 hover:bg-white hover:text-ink"

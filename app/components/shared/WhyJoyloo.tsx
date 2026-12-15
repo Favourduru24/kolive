@@ -90,7 +90,7 @@ export default function WhyJoyloo() {
         <div className="relative min-h-[320px] overflow-hidden rounded-card sm:min-h-[400px]">
           <div className="why-image absolute inset-0">
             <Image
-              src="/images/hero4.jpeg"
+              src="/images/hero4.jpg"
               alt="Happy educator engaging with children"
               fill
               sizes="(max-width: 768px) 100vw, 33vw"
@@ -104,7 +104,7 @@ export default function WhyJoyloo() {
               className="why-caption block text-[10px] font-extrabold uppercase tracking-widest text-white/80"
               style={delay(1100)}
             >
-              The Ave Maria Difference
+              The Gemstone Difference
             </span>
             <p className="why-caption mt-1 text-lg font-black text-white" style={delay(1250)}>
               Every child matters.

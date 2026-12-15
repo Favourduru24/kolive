@@ -244,7 +244,7 @@ export const programs = [
     {
       question: "What age groups do you accept?",
       answer:
-        "Ave Maria welcomes children between the ages of 3 and 22, with learning experiences designed around their individual developmental stages.",
+        "Gemstone welcomes children between the ages of 3 and 22, with learning experiences designed around their individual developmental stages.",
     },
     {
       question: "What is your daily schedule like?",
@@ -264,7 +264,7 @@ export const programs = [
     {
       question: "Can we schedule a visit before enrolling?",
       answer:
-        "Absolutely. We encourage families to arrange a visit, meet our educators and experience the Ave Maria Academy environment before making an enrollment decision.",
+        "Absolutely. We encourage families to arrange a visit, meet our educators and experience the Gemstone Academy environment before making an enrollment decision.",
     },
   ];
   
@@ -318,14 +318,14 @@ export interface GalleryItem {
   ratio: string; // Tailwind aspect class, for the masonry layout
 }
 
-const unsplashA = "/images/hero4.jpeg";
+const unsplashA = "/images/hero7.jpg";
 const unsplashB = "/images/hero2.jpg";
 
 export const galleryItems: GalleryItem[] = [
   { id: "g1", src: "/images/hero6.jpg", alt: "Children learning together in a bright classroom", title: "Morning circle time", category: "Classrooms", ratio: "aspect-[4/3]" },
   { id: "g2", src: "/images/images1.jpeg", alt: "Smiling child at play", title: "Big smiles, big ideas", category: "Outdoor Play", ratio: "aspect-[4/5]" },
   { id: "g3", src: unsplashA, alt: "Educator reading with children", title: "Story corner", category: "Classrooms", ratio: "aspect-square" },
-  { id: "g4", src: "/images/hero4.jpeg", alt: "Child focused on a learning activity", title: "Hands-on discovery", category: "Arts & Crafts", ratio: "aspect-[3/4]" },
+  { id: "g4", src: "/images/hero2.jpg", alt: "Child focused on a learning activity", title: "Hands-on discovery", category: "Arts & Crafts", ratio: "aspect-[3/4]" },
   { id: "g5", src: unsplashB, alt: "Children enjoying the learning environment", title: "Exploring together", category: "Events", ratio: "aspect-[4/3]" },
   { id: "g6", src: "/images/images4.jpeg", alt: "Group activity in class", title: "Teamwork time", category: "Classrooms", ratio: "aspect-[4/5]" },
   { id: "g7", src: "/images/images3.jpeg", alt: "Child painting", title: "Little artists", category: "Arts & Crafts", ratio: "aspect-square" },
@@ -343,7 +343,7 @@ export const admissionSteps: AdmissionStep[] = [
   { title: "Apply online", description: "Fill in the short application form below. It takes about five minutes." },
   { title: "Visit our school", description: "Tour our classrooms and play spaces, and meet the team who'll care for your child." },
   { title: "Meet & play", description: "A relaxed, play-based meeting so we can get to know your child and their needs." },
-  { title: "Welcome to Ave Maria Academy", description: "Confirm your place, complete enrolment and get ready for a joyful first day." },
+  { title: "Welcome to Gemstone Academy", description: "Confirm your place, complete enrolment and get ready for a joyful first day." },
 ];
 
 export const admissionRequirements: string[] = [

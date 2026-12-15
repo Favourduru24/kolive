@@ -74,7 +74,7 @@ export default function ClassroomShowcase() {
         <div ref={mediaRef} className="showcase-media absolute inset-x-0 -inset-y-[2%]"> 
           {/* -inset-y-[8%] */}
           <Image
-            src="/images/hero.jpg"
+            src="/images/hero.jpeg"
             alt="Children learning and playing together in a classroom"
             fill
             priority

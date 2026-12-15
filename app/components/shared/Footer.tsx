@@ -52,12 +52,12 @@ export default function Footer() {
 
            <a href="/" className="flex items-center gap-4">
                        <span className="flex h-8 w-8 items-center justify-center rounded-full bg-brand-primary text-lg font-black text-white">
-                        <Image src={'/images/images2.jpeg'} width={500} height={500} alt="Ave Maria Logo"/>
+                        <Image src={'/images/logo.jpg'} width={500} height={500} alt="Gemstone Logo"/>
                        </span>
            
                        <div className="flex flex-col gap-">
                        <span className="text-[19px] font-black tracking-tight">
-                       Ave Maria 
+                       Gemstone 
                        </span>
            
                        <span className="text-[19px] font-black tracking-tight hidden sm:inline-block">
@@ -128,11 +128,11 @@ export default function Footer() {
         <div className="mt-14 grid grid-cols-1 gap-5 border-t border-brand-border pt-8 sm:grid-cols-3">
 
           <a
-            href="mailto:hello@joyloo.com"
+            href="mailto:hello@gemstone.com"
             className="flex items-center gap-3 text-[13px] font-semibold text-ink-soft hover:text-brand-primary"
           >
             <Mail size={15} />
-            hello@joyloo.com
+            hello@gemstone.com
           </a>
 
           <a
@@ -154,7 +154,7 @@ export default function Footer() {
         <div className="mt-10 flex flex-col justify-between gap-5 border-t border-brand-border pt-7 sm:flex-row sm:items-center">
 
           <p className="text-[13px] font-semibold text-ink-soft">
-            © 2026 Joyloo. All rights reserved.
+            © 2026 Gemstone. All rights reserved.
           </p>
 
           <div className="flex flex-wrap gap-6">

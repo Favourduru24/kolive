@@ -3,8 +3,8 @@ import PageHero from "../components/shared/PageHero";
 import ResourcesList from "./components/ResourcesList";
 
 export const metadata: Metadata = {
-  title: "Parent Resources |  Ave Maria",
-  description: "Forms, policies, menus and guides for  Ave Maria International Academy families, all in one place.",
+  title: "Parent Resources |  Gemstone",
+  description: "Forms, policies, menus and guides for  Gemstone International Academy families, all in one place.",
 };
 
 export default function ParentResourcesPage() {
