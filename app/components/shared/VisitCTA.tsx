@@ -141,7 +141,7 @@ export default function VisitCTA() {
           </h2>
 
           <p
-            className="cta-left mt-5 max-w-[400px] text-xs font-medium leading-7 text-white/80 sm:text-sm"
+            className="cta-left mt-5 max-w-[400px] text-[17px] font-medium leading-7 text-white/80 "
             style={delay(afterWords + 100)}
           >
             Meet our educators, explore our learning spaces and

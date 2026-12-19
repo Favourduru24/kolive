@@ -55,7 +55,7 @@ export default function FAQ() {
             Clear answers to help you feel confident.
           </h2>
 
-          <p className="faq-up mt-4 text-[14px] font-medium leading-6 text-ink-soft" style={delay(240)}>
+          <p className="faq-up mt-4 text-[16px] font-medium leading-6 text-ink-soft" style={delay(240)}>
             Find helpful information about  Gemstone Academy, our programs
             and what your child&apos;s experience will look like.
           </p>
@@ -108,7 +108,7 @@ export default function FAQ() {
                   <div className="overflow-hidden">
                     <p
                       className={clsx(
-                        "faq-answer px-5 pb-5 text-[14px] font-medium leading-[1.9] text-ink-soft",
+                        "faq-answer px-5 pb-5 text-[16px] font-medium leading-[1.9] text-ink-soft",
                         isOpen && "is-open"
                       )}
                     >

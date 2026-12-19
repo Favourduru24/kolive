@@ -73,7 +73,7 @@ export default function Hero() {
 
         {/* Supporting text */}
         <p
-          className="hero-fade-up mx-auto mt-6 max-w-[570px] text-[13px] font-medium leading-7 text-ink-soft sm:text-[14px]"
+          className="hero-fade-up mx-auto mt-6 max-w-[570px] text-[17px] font-medium leading-7 text-ink-soft"
           style={delay(afterHeading + 100)}
         >
           We providel experie an enriching educationance that inspires curiosity, nurtures individual talents, builds strong character, and equips every student with the knowledge and confidence to thrive.

@@ -41,7 +41,7 @@ export default function AdmissionRequirements() {
                   <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-primary">
                     <Check size={12} strokeWidth={3} />
                   </span>
-                  <span className="text-[14px] font-bold leading-snug">{req}</span>
+                  <span className="text-[16px] font-bold leading-snug">{req}</span>
                 </div>
               </li>
             ))}
@@ -60,7 +60,7 @@ export default function AdmissionRequirements() {
                   <h3 className="text-lg font-black tracking-tight">{group.name}</h3>
                   <span className="rounded-full bg-brand-primary px-3 py-1 text-[10px] font-extrabold">{group.ages}</span>
                 </div>
-                <p className="mt-2 text-[14px] font-medium leading-[1.8] text-white/70">{group.description}</p>
+                <p className="mt-2 text-[16px] font-medium leading-[1.8] text-white/70">{group.description}</p>
                 <p className="mt-4 flex items-center gap-2 text-[11px] font-bold text-white/60">
                   <Clock size={13} /> {group.schedule}
                 </p>

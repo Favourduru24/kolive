@@ -60,7 +60,7 @@ export default function OurStory() {
             A school with a big heart.
           </h2>
 
-          <p className="reveal-up mt-5 text-sm font-medium leading-8 text-ink-soft" style={delay(240)}>
+          <p className="reveal-up mt-5 text-[16px] font-medium leading-8 text-ink-soft" style={delay(240)}>
 Gemstone believes every child deserves quality education, strong values, and an environment to discover their potential. We are a learning community committed to raising confident, knowledgeable, and responsible future leaders.
 
 From Nursery through Primary to Secondary, we combine academic excellence, practical learning, and character development to prepare every student for a successful future.

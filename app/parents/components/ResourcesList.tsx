@@ -59,7 +59,7 @@ export default function ResourcesList() {
               <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-primary text-white transition-transform duration-300 group-hover:rotate-6">
                 <Icon size={17} />
               </span>
-              <span className="text-xs font-black text-ink">{label}</span>
+              <span className="text-[1.2rem] font-black text-ink">{label}</span>
             </Link>
           </div>
         ))}
@@ -123,7 +123,7 @@ export default function ResourcesList() {
                       {r.category}
                     </span>
                   </div>
-                  <p className="mt-1 text-[11px] font-medium leading-relaxed text-ink-soft">{r.description}</p>
+                  <p className="mt-1 text-[16px] font-medium leading-relaxed text-ink-soft">{r.description}</p>
                 </div>
 
                 {r.download ? (
@@ -152,7 +152,7 @@ export default function ResourcesList() {
       <div className="reveal-item mt-14 flex flex-col items-start justify-between gap-5 rounded-section bg-[#35180D] p-8 text-white sm:flex-row sm:items-center sm:p-10">
         <div>
           <h2 className="text-xl font-black tracking-tight sm:text-2xl">Can&apos;t find what you need?</h2>
-          <p className="mt-2 text-xs font-medium text-white/70">Our office team is happy to help with any form or question.</p>
+          <p className="mt-2 text-[1rem] font-medium text-white/70">Our office team is happy to help with any form or question.</p>
         </div>
         <a href="mailto:hello@gemstone.com" className="primary-button hero-shine group shrink-0">
           <MessageCircle size={14} className="mr-2" /> Contact the Office

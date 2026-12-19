@@ -50,12 +50,12 @@ export default function ApplySection() {
                   <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-primary text-[10px] font-black">
                     {i + 1}
                   </span>
-                  <span className="pt-0.5 text-[11px] font-medium leading-relaxed text-white/80">{item}</span>
+                  <span className="pt-0.5 text-[16px] font-medium leading-relaxed text-white/80">{item}</span>
                 </li>
               ))}
             </ol>
 
-            <div className="mt-8 flex flex-col gap-3 border-t border-white/10 pt-6 text-[11px] font-bold text-white/80">
+            <div className="mt-8 flex flex-col gap-3 border-t border-white/10 pt-6 text-[13px] font-bold text-white/80">
               <a href="tel:+000000000" className="flex items-center gap-3 transition hover:text-white">
                 <Phone size={14} className="text-brand-accent" /> +000 000 0000
               </a>

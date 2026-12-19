@@ -59,7 +59,7 @@ export default function TrustFeatures() {
               {feature.title}
             </h3>
 
-            <p className="mt-2 max-w-[220px] text-[14px] font-medium leading-[1.8] text-ink-soft">
+            <p className="mt-2 max-w-[220px] text-[16px] font-medium leading-[1.8] text-ink-soft">
               {feature.description}
             </p>
           </div>

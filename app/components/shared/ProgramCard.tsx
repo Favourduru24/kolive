@@ -36,18 +36,18 @@ export default function ProgramCard({
         {title}
       </h3>
 
-      <p className="mt-3 text-[13px] font-medium leading-[1.8] text-ink-soft">
+      <p className="mt-3 text-[16px] font-medium leading-[1.8] text-ink-soft">
         {description}
       </p>
 
-      <p className="mt-3 text-[9px] font-bold text-ink">
+      <p className="mt-3 text-[12px] font-bold text-ink">
         {activities}
       </p>
 
       <div className="mt-auto pt-5">
         <Link
           href={href}
-          className="inline-flex items-center gap-2 text-[10px] font-extrabold text-ink transition-colors hover:text-brand-primary"
+          className="inline-flex items-center gap-2 text-[12px] font-extrabold text-ink transition-colors hover:text-brand-primary"
         >
           <span className="flex h-6 w-6 items-center justify-center rounded-md bg-surface-muted">
             <ArrowUpRight size={13} />

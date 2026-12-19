@@ -32,7 +32,7 @@ export default function MissionValues() {
             <h2 className="text-2xl font-black tracking-tight sm:text-3xl">
             Our Mission
           </h2>
-          <p className="mt-4 text-sm font-medium leading-7 text-white/85">
+          <p className="mt-4 text-[16px] font-medium leading-7 text-white/85">
             To provide quality education in a nurturing environment that inspires academic excellence, builds strong character, and empowers every student to discover and fulfil their potential.
           </p>
           </article>
@@ -46,7 +46,7 @@ export default function MissionValues() {
             <h2 className="text-2xl font-black tracking-tight sm:text-3xl">
               Our Vision
             </h2>
-            <p className="mt-4 text-sm font-medium leading-7 text-white/80">
+            <p className="mt-4 text-[16px] font-medium leading-7 text-white/80">
               To raise confident, knowledgeable, and responsible individuals equipped with the values, skills, and vision to become leaders and make meaningful contributions to society.
             </p>
           </article>
@@ -80,7 +80,7 @@ export default function MissionValues() {
                 </span>
                 <div>
                   <h3 className="text-[1rem] font-black tracking-tight text-ink">{value.title}</h3>
-                  <p className="mt-1.5 text-[14px] font-medium leading-[1.9] text-ink-soft">{value.description}</p>
+                  <p className="mt-1.5 text-[16px] font-medium leading-[1.9] text-ink-soft">{value.description}</p>
                 </div>
               </article>
             </div>

@@ -41,8 +41,8 @@ function ScheduleItem({ time, title, description, icon, active = false }: Schedu
 
       <div className="min-w-0 flex-1">
         <span className="text-[9px] font-extrabold uppercase tracking-wider text-ink-soft">{time}</span>
-        <h3 className="mt-1 text-sm font-black tracking-tight text-ink">{title}</h3>
-        <p className="mt-1 text-[10px] font-medium leading-relaxed text-ink-soft">{description}</p>
+        <h3 className="mt-1 text-lg font-black tracking-tight text-ink">{title}</h3>
+        <p className="mt-1 text-[16px] font-medium leading-relaxed text-ink-soft">{description}</p>
       </div>
     </article>
   );
@@ -118,7 +118,7 @@ export default function DailySchedule() {
           </h2>
 
           <p
-            className="schedule-up mt-5 max-w-[340px] text-sm font-medium leading-7 text-ink-soft"
+            className="schedule-up mt-5 max-w-[340px] text-[16px] font-medium leading-7 text-ink-soft"
             style={delay(240)}
           >
             From classroom activities to sports, events, and extracurricular programmes, students enjoy opportunities to discover their interests, build relationships, and develop skills beyond academics.

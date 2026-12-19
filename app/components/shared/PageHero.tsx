@@ -38,7 +38,7 @@ export default function PageHero({ eyebrow, title, description, children }: Page
         </h1>
 
         <p
-          className="hero-fade-up mx-auto mt-6 max-w-[570px] text-[15px] font-medium leading-7 text-ink-soft"
+          className="hero-fade-up mx-auto mt-6 max-w-[570px] text-[18px] font-medium leading-7 text-ink-soft"
           style={delay(afterTitle + 100)}
         >
           {description}

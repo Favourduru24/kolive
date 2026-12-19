@@ -48,7 +48,7 @@ export default function AdmissionSteps() {
                   <Icon size={20} />
                 </div>
                 <h3 className="text-[16px] font-black tracking-tight text-ink">{step.title}</h3>
-                <p className="mt-2 text-[14px] font-medium leading-[1.9] text-ink-soft">{step.description}</p>
+                <p className="mt-2 text-[16px] font-medium leading-[1.9] text-ink-soft">{step.description}</p>
               </article>
             </div>
           );

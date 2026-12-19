@@ -61,10 +61,10 @@ function TestimonialCard({ name, role, initials, rating, quote }: TestimonialCar
         ))}
       </div>
 
-      <p className="flex-1 text-[13px] font-medium leading-[1.9] text-ink-soft">&ldquo;{quote}&rdquo;</p>
+      <p className="flex-1 text-[16px] font-medium leading-[1.9] text-ink-soft">&ldquo;{quote}&rdquo;</p>
 
       <div className="mt-5 flex items-center gap-3 border-t border-brand-border pt-4">
-        <div className="testimonial-avatar flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-surface-muted text-[10px] font-black text-ink">
+        <div className="testimonial-avatar flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-surface-muted text-[16px] font-black text-ink">
           {initials}
         </div>
 
@@ -123,7 +123,7 @@ export default function Testimonials() {
         </h2>
 
         <p
-          className="testimonial-up mx-auto mt-4 max-w-[400px] text-sm font-medium leading-6 text-ink-soft"
+          className="testimonial-up mx-auto mt-4 max-w-[400px] text-[16px] font-medium leading-6 text-ink-soft"
           style={delay(240)}
         >
           Every child&apos;s journey is unique. Here&apos;s what families

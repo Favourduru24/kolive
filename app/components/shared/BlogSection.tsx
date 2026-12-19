@@ -75,13 +75,13 @@ function BlogCard({
           {title}
         </h3>
 
-        <p className="mt-2 text-[13px] font-medium leading-[1.8] text-ink-soft">
+        <p className="mt-2 text-[16px] font-medium leading-[1.8] text-ink-soft">
           {description}
         </p>
 
         <Link
           href="/blog"
-          className="mt-4 inline-flex items-center gap-2 text-[10px] font-extrabold text-ink transition-colors hover:text-brand-primary"
+          className="mt-4 inline-flex items-center gap-2 text-[12px] font-extrabold text-ink transition-colors hover:text-brand-primary"
         >
           Read Article
           <ArrowUpRight size={13} />

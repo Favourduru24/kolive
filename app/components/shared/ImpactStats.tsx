@@ -32,7 +32,7 @@ export default function ImpactStats() {
           A Legacy of Learning. A Future of Possibilities.
           </h2>
 
-          <p className="mt-4 max-w-[380px] text-sm font-medium leading-6 text-white/75">
+          <p className="mt-4 max-w-[380px] text-[16px] font-medium leading-6 text-white/75">
           Our commitment to quality education is reflected in the milestones we achieve, the students we nurture, and the community we continue to build.
           </p>
 
@@ -47,11 +47,11 @@ export default function ImpactStats() {
                 {stat.value}
               </h3>
 
-              <p className="mt-3 text-xs font-extrabold text-white">
+              <p className="mt-3 text-sm font-extrabold text-white">
                 {stat.label}
               </p>
 
-              <p className="mt-2 max-w-[180px] text-[10px] font-medium leading-relaxed text-white/65">
+              <p className="mt-2 max-w-[180px] text-[18px] font-medium leading-relaxed text-white/65">
                 {stat.description}
               </p>
             </div>

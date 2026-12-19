@@ -20,7 +20,7 @@ function BenefitItem({ title, description }: BenefitItemProps) {
 
       <h3 className="text-sm font-black leading-snug tracking-tight text-ink">{title}</h3>
 
-      <p className="mt-2 text-[10px] font-medium leading-[1.8] text-ink-soft">{description}</p>
+      <p className="mt-2 text-[16px] font-medium leading-[1.8] text-ink-soft">{description}</p>
     </article>
   );
 }

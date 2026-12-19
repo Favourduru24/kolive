@@ -49,7 +49,7 @@ export default function ApproachCard({
 </div>
 
       <div className="relative z-10">
-        <span className="mb-2 block text-[9px] font-black uppercase tracking-[0.15em] opacity-60">
+        <span className="mb-2 block text-[12px] font-black uppercase tracking-[0.15em] opacity-60">
           Approach {number}
         </span>
 
@@ -57,7 +57,7 @@ export default function ApproachCard({
           {title}
         </h3>
 
-        <p className="mt-3 text-[14px] font-semibold leading-[1.6] opacity-80">
+        <p className="mt-3 text-[16px] font-semibold leading-[1.6] opacity-80">
           {description}
         </p>
       </div>

@@ -66,7 +66,7 @@ export default function Footer() {
                        </div>
               </a>
 
-            <p className="mt-5 text-sm font-medium leading-7 text-ink-soft">
+            <p className="mt-5 text-[16px] font-medium leading-7 text-ink-soft">
               Where little minds grow through play, care and confidence.
               Creating meaningful early learning experiences for every child.
             </p>
