@@ -154,7 +154,7 @@ export default function ResourcesList() {
           <h2 className="text-xl font-black tracking-tight sm:text-2xl">Can&apos;t find what you need?</h2>
           <p className="mt-2 text-[1rem] font-medium text-white/70">Our office team is happy to help with any form or question.</p>
         </div>
-        <a href="mailto:hello@gemstone.com" className="primary-button hero-shine group shrink-0">
+        <a href="mailto:hello@Kolive.com" className="primary-button hero-shine group shrink-0">
           <MessageCircle size={14} className="mr-2" /> Contact the Office
         </a>
       </div>

@@ -8,8 +8,8 @@ import FAQ from "../components/shared/FAQ";
 import VisitCTA from "../components/shared/VisitCTA";
 
 export const metadata: Metadata = {
-  title: "Admission | Gemstone",
-  description: "Apply to Gemstone in four simple steps. Admissions are open for children aged 1–6.",
+  title: "Admission | Kolive",
+  description: "Apply to Kolive in four simple steps. Admissions are open for children aged 1–6.",
 };
 
 export default function AdmissionPage() {
@@ -18,7 +18,7 @@ export default function AdmissionPage() {
       <PageHero
         eyebrow="Admissions Open"
         title="A warm welcome starts with a simple step."
-        description="Joining Gemstone is easy. Apply online, visit our school and let your child discover a place where they feel safe, loved and ready to learn."
+        description="Joining Kolive is easy. Apply online, visit our school and let your child discover a place where they feel safe, loved and ready to learn."
       >
         <a href="#apply" className="primary-button hero-shine group">
           Apply Now

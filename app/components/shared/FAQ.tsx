@@ -56,7 +56,7 @@ export default function FAQ() {
           </h2>
 
           <p className="faq-up mt-4 text-[16px] font-medium leading-6 text-ink-soft" style={delay(240)}>
-            Find helpful information about  Gemstone Academy, our programs
+            Find helpful information about  Kolive Academy, our programs
             and what your child&apos;s experience will look like.
           </p>
         </div>

@@ -35,7 +35,7 @@ export default function ApplySection() {
           className="reveal-up text-3xl font-black leading-tight tracking-[-0.04em] text-ink sm:text-4xl"
           style={delay(120)}
         >
-          Start your child&apos;s  Gemstone journey.
+          Start your child&apos;s  Kolive journey.
         </h2>
       </div>
 
@@ -59,8 +59,8 @@ export default function ApplySection() {
               <a href="tel:+000000000" className="flex items-center gap-3 transition hover:text-white">
                 <Phone size={14} className="text-brand-accent" /> +000 000 0000
               </a>
-              <a href="mailto:hello@gemstone.com" className="flex items-center gap-3 transition hover:text-white">
-                <Mail size={14} className="text-brand-accent" /> hello@gemstone.com
+              <a href="mailto:hello@Kolive.com" className="flex items-center gap-3 transition hover:text-white">
+                <Mail size={14} className="text-brand-accent" /> hello@Kolive.com
               </a>
               <span className="flex items-center gap-3">
                 <Clock size={14} className="text-brand-accent" /> Mon–Fri · 8:00am – 4:00pm

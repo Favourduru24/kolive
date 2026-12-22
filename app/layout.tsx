@@ -12,7 +12,7 @@ const nunito = Nunito_Sans({
 });
 
 export const metadata: Metadata = {
-  title: " Gemstone International Academy | Where Little Minds Grow",
+  title: " Kolive International Academy | Where Little Minds Grow",
   description:
     "Where little minds grow through play, care, and confidence.",
 };

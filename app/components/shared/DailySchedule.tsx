@@ -107,7 +107,7 @@ export default function DailySchedule() {
         <div className="max-w-[400px]">
           <span className="schedule-up eyebrow mb-6 text-brand-primary" style={delay(0)}>
             <span className="hero-ping h-1.5 w-1.5 rounded-full bg-brand-primary" />
-            A Day at  Gemstone Academy
+            A Day at  Kolive Academy
           </span>
 
           <h2

@@ -24,7 +24,7 @@ export interface LegalSection {
         id: "who-we-are",
         title: "Who we are",
         body: [
-          "Gemstone Academy ([School legal name], [address]) is responsible for the personal information described in this policy. We handle information in line with [applicable data protection law, e.g. the Nigeria Data Protection Act 2023 or the GDPR].",
+          "Kolive Academy ([School legal name], [address]) is responsible for the personal information described in this policy. We handle information in line with [applicable data protection law, e.g. the Nigeria Data Protection Act 2023 or the GDPR].",
           "You can reach us about anything in this policy at [privacy email].",
         ],
       },
@@ -126,7 +126,7 @@ export interface LegalSection {
     eyebrow: "Safeguarding & Child Protection",
     title: "Every child's safety comes first.",
     description:
-      "Safeguarding is everyone's responsibility at Gemstone International Academy. This policy sets out how we protect children and what to do if you have a concern.",
+      "Safeguarding is everyone's responsibility at Kolive International Academy. This policy sets out how we protect children and what to do if you have a concern.",
     updated: "[Date]",
     sections: [
       {

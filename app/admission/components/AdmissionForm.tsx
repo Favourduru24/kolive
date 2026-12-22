@@ -312,7 +312,7 @@ export default function AdmissionForm() {
                   className="mt-0.5 h-4 w-4 shrink-0 accent-[var(--color-brand-primary)]"
                 />
                 <span className="text-[11px] font-medium leading-relaxed text-ink">
-                  I confirm the information is correct and agree to Gemstone contacting me about this application.
+                  I confirm the information is correct and agree to Kolive contacting me about this application.
                 </span>
               </label>
               {errors.consent && (

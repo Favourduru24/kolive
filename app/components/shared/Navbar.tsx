@@ -15,16 +15,16 @@ export default function Navbar() {
           {/* Logo */}
           <a href="/" className="flex items-center gap-4">
             <span className="flex h-8 w-8 items-center justify-center rounded-full bg-brand-primary text-lg font-black text-white">
-             <Image src={'/images/logo.jpg'} width={500} height={500} alt="Gemstone Logo"/>
+             <Image src={'/images/logo.jpg'} width={500} height={500} alt="Kolive Logo"/>
             </span>
 
             <div className="flex flex-col gap-">
             <span className="text-[19px] font-black tracking-tight">
-            Gemstone 
+            Kolive 
             </span>
 
             <span className="text-[19px] font-black tracking-tight hidden sm:inline-block">
-            montessori school
+            International school
             </span>
             </div>
           </a>

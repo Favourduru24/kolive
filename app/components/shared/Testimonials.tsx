@@ -127,7 +127,7 @@ export default function Testimonials() {
           style={delay(240)}
         >
           Every child&apos;s journey is unique. Here&apos;s what families
-          have to say about their experiences with  Gemstone Internation Academy.
+          have to say about their experiences with  Kolive Internation Academy.
         </p>
       </div>
 
